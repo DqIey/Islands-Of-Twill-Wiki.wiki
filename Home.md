@@ -23,7 +23,7 @@ Welcome to **Islands of Twill**, an immersive RPG experience on Minecraft Bedroc
 <div align="center">
   <!-- Discord widget embed: replace `YOUR_SERVER_ID` -->
   <iframe
-    src="https://discord.com/widget?id=YOUR_SERVER_ID&theme=dark"
+    src="https://discord.com/widget?id=1376665632107528192&theme=dark"
     width="350"
     height="500"
     allowtransparency="true"
