@@ -22,7 +22,7 @@
 4. **No Cheating/Hacking**  
    Please don't hack/Cheat on this server. You do not need advantages over other players, everyone has the same opportunities. This includes Auto clicking/Double clicking. CPS will be limited to 15.  
 5. **Language**  
-   All languages are promoted in global chat; try to keep profanity moderate though.
+   All languages are promoted in global chat; try to keep profanity moderate though, our members are of ALL ages.
 
 ---
 
