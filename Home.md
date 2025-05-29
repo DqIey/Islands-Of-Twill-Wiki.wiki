@@ -9,8 +9,7 @@ Welcome to **Islands of Twill**, an immersive RPG experience on Minecraft Bedroc
 
 ## 🗺️ Quick Links
 - [Rules](Rules)  
-- [Getting Started](Getting-Started)  
-- [Events Calendar](Events)  
+- [Getting Started](Getting-Started)   
 - [Lore](Lore)  
 
 ---
