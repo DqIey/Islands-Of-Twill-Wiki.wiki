@@ -12,9 +12,9 @@
 
 ---
 
-## 2. Minecraft Server Rules
-1. **No Griefing**  
-   Do not destroy, steal from, or alter other players’ builds.
+## 2. In-Game Rules
+1. **No Boosting**  
+   Do not pay, give items to other players or alt accounts to increase their chances at beating the game. *There is in-game features for a reason* .
 2. **No X-ray or Duplication Glitches**  
    Play fair—exploits are bannable offenses.
 3. **PvP is by Consent**  
