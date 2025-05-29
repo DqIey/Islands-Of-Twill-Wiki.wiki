@@ -3,7 +3,7 @@
 Welcome to **Islands of Twill**, an immersive RPG experience on Minecraft Bedrock with a bustling Discord community!
 
 **Server IP**: `play.islandsoftwill.com`  
-**Discord**: [Join us on Discord](https://discord.gg/your-invite)
+**Discord**: [Join us on Discord](https://discord.gg/QdMHXCdnbM)
 
 ---
 
