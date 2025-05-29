@@ -12,7 +12,7 @@
 
 ---
 
-## 2. In-Game Rules
+## In-Game Rules
 1. **No Boosting**  
    Do not pay, give items to other players or alt accounts to increase their chances at beating the game. *There is in-game features for a reason* .
 2. **No Abusing Glitches**  
