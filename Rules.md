@@ -15,14 +15,14 @@
 ## 2. In-Game Rules
 1. **No Boosting**  
    Do not pay, give items to other players or alt accounts to increase their chances at beating the game. *There is in-game features for a reason* .
-2. **No X-ray or Duplication Glitches**  
-   Play fair—exploits are bannable offenses.
-3. **PvP is by Consent**  
-   Only engage in PvP if both parties agree.
-4. **Respect Spawn & Public Builds**  
-   Builds near spawn are protected; treat them as community property.
+2. **No Abusing Glitches**  
+   Play fair—exploits are bannable offenses. ***This includes, but is not limited to, duplication glitches***
+3. **IRL Trading**
+   IRL trading is allowed, but not encouraged, do not come running to staff if you get scammed.
+4. **No Cheating/Hacking**  
+   Please don't hack/Cheat on this server. You do not need advantages over other players, everyone has the same opportunities. This includes Auto clicking/Double clicking. CPS will be limited to 15.  
 5. **Language**  
-   English only in global chat; keep profanity moderate.
+   All languages are promoted in global chat; try to keep profanity moderate though.
 
 ---
 
