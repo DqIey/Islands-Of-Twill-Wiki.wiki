@@ -1,6 +1,6 @@
 # Rules
 
-## 1. Discord Rules
+## Discord Rules
 1. **Be Respectful**  
    No harassment, hate speech, or targeted insults.
 2. **No Spamming**  
