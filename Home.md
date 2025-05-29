@@ -1,1 +1,1 @@
-Welcome to the Islands-Of-Twill-Wiki wiki!
+Welcome to the wiki for The Islands Of Twill!
